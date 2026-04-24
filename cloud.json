@@ -1,0 +1,389 @@
+{
+  "scripts": [
+    {
+      "name": "Chimera Alpha",
+      "id": 1001,
+      "raw_url": ""
+    },
+    {
+      "name": "Grenade Helper",
+      "id": 1002,
+      "raw_url": ""
+    },
+    {
+      "name": "Super Toos",
+      "id": 1003,
+      "raw_url": ""
+    },
+    {
+      "name": "LCsense",
+      "id": 1004,
+      "raw_url": ""
+    },
+    {
+      "name": "Scoreboard Equipment",
+      "id": 1005,
+      "raw_url": ""
+    },
+    {
+      "name": "voyager",
+      "id": 1006,
+      "raw_url": ""
+    },
+    {
+      "name": "Aesthetic beta",
+      "id": 1007,
+      "raw_url": ""
+    },
+    {
+      "name": "Andromeda",
+      "id": 1008,
+      "raw_url": ""
+    },
+    {
+      "name": "Wraith",
+      "id": 1009,
+      "raw_url": ""
+    },
+    {
+      "name": "Cheat Revealer",
+      "id": 1010,
+      "raw_url": ""
+    },
+    {
+      "name": "Genesis",
+      "id": 1011,
+      "raw_url": ""
+    },
+    {
+      "name": "Model Changer",
+      "id": 1012,
+      "raw_url": ""
+    },
+    {
+      "name": "Frost",
+      "id": 1013,
+      "raw_url": ""
+    },
+    {
+      "name": "Excord",
+      "id": 1014,
+      "raw_url": ""
+    },
+    {
+      "name": "EqualityTwiligh",
+      "id": 1015,
+      "raw_url": ""
+    },
+    {
+      "name": "Eternal",
+      "id": 1016,
+      "raw_url": ""
+    },
+    {
+      "name": "Gingersense",
+      "id": 1017,
+      "raw_url": ""
+    },
+    {
+      "name": "Luasense",
+      "id": 1018,
+      "raw_url": ""
+    },
+    {
+      "name": "AcidTech",
+      "id": 1019,
+      "raw_url": ""
+    },
+    {
+      "name": "Angelwings",
+      "id": 1020,
+      "raw_url": ""
+    },
+    {
+      "name": "Nyanza Beta",
+      "id": 1021,
+      "raw_url": ""
+    },
+    {
+      "name": "ARC",
+      "id": 1022,
+      "raw_url": ""
+    },
+    {
+      "name": "xo-yaw",
+      "id": 1023,
+      "raw_url": ""
+    },
+    {
+      "name": "melancholia dev",
+      "id": 1024,
+      "raw_url": ""
+    },
+    {
+      "name": "Andromeda Beta",
+      "id": 1025,
+      "raw_url": ""
+    },
+    {
+      "name": "Emberlash",
+      "id": 1026,
+      "raw_url": ""
+    },
+    {
+      "name": "Idealyaw",
+      "id": 1027,
+      "raw_url": ""
+    },
+    {
+      "name": "Import-Export configs",
+      "id": 1028,
+      "raw_url": ""
+    },
+    {
+      "name": "Hysteria",
+      "id": 2029,
+      "raw_url": ""
+    },
+    {
+      "name": "Serenity",
+      "id": 2030,
+      "raw_url": ""
+    },
+    {
+      "name": "Chernobyl",
+      "id": 2031,
+      "raw_url": ""
+    }
+  ],
+  "setts": [
+    {
+      "name": "aesthetic_neaxy",
+      "id": 2001,
+      "lua_id": 1007,
+      "raw_url": ""
+    },
+    {
+      "name": "angelwings_4nle_1",
+      "id": 2002,
+      "lua_id": 1020,
+      "raw_url": ""
+    },
+    {
+      "name": "angelwings_last",
+      "id": 2003,
+      "lua_id": 1020,
+      "raw_url": ""
+    },
+    {
+      "name": "angelwings_kabaka",
+      "id": 2004,
+      "lua_id": 1020,
+      "raw_url": ""
+    },
+    {
+      "name": "chernobyl_sherlok",
+      "id": 2005,
+      "lua_id": 2031,
+      "raw_url": ""
+    },
+    {
+      "name": "chimera_sherlok",
+      "id": 2006,
+      "lua_id": 1001,
+      "raw_url": ""
+    },
+    {
+      "name": "hysteria_sherlok",
+      "id": 2007,
+      "lua_id": 2029,
+      "raw_url": ""
+    },
+    {
+      "name": "hysteria_enq",
+      "id": 2008,
+      "lua_id": 2029,
+      "raw_url": ""
+    },
+    {
+      "name": "hysteria_nl1",
+      "id": 2009,
+      "lua_id": 2029,
+      "raw_url": ""
+    },
+    {
+      "name": "idealyaw_setts",
+      "id": 2010,
+      "lua_id": 1027,
+      "raw_url": ""
+    },
+    {
+      "name": "angelwings_jaddie",
+      "id": 2011,
+      "lua_id": 1020,
+      "raw_url": ""
+    },
+    {
+      "name": "xoyaw_kabaka",
+      "id": 2012,
+      "lua_id": 1023,
+      "raw_url": ""
+    },
+    {
+      "name": "angelwings_lee",
+      "id": 2013,
+      "lua_id": 1020,
+      "raw_url": ""
+    },
+    {
+      "name": "luasense_lee",
+      "id": 2014,
+      "lua_id": 1018,
+      "raw_url": ""
+    },
+    {
+      "name": "angelwings_lord7alm",
+      "id": 2015,
+      "lua_id": 1020,
+      "raw_url": ""
+    },
+    {
+      "name": "luasense_pirex",
+      "id": 2016,
+      "lua_id": 1018,
+      "raw_url": ""
+    },
+    {
+      "name": "angelwings_p1tch",
+      "id": 2017,
+      "lua_id": 1020,
+      "raw_url": ""
+    },
+    {
+      "name": "angelwings_p1tch_2",
+      "id": 2018,
+      "lua_id": 1020,
+      "raw_url": ""
+    },
+    {
+      "name": "angelwings_p1tch_3",
+      "id": 2019,
+      "lua_id": 1020,
+      "raw_url": ""
+    },
+    {
+      "name": "angelwings_pirex_new",
+      "id": 2020,
+      "lua_id": 1020,
+      "raw_url": ""
+    },
+    {
+      "name": "angelwings_pirex",
+      "id": 2021,
+      "lua_id": 1020,
+      "raw_url": ""
+    },
+    {
+      "name": "angelwings_pirex_last_1",
+      "id": 2022,
+      "lua_id": 1020,
+      "raw_url": ""
+    },
+    {
+      "name": "angelwings_pirex_last",
+      "id": 2023,
+      "lua_id": 1020,
+      "raw_url": ""
+    },
+    {
+      "name": "nyanza_sata_1",
+      "id": 2024,
+      "lua_id": 1021,
+      "raw_url": ""
+    },
+    {
+      "name": "serenity_sherlok",
+      "id": 2025,
+      "lua_id": 2030,
+      "raw_url": ""
+    },
+    {
+      "name": "angelwings_shadow",
+      "id": 2026,
+      "lua_id": 1020,
+      "raw_url": ""
+    },
+    {
+      "name": "nyanza_shadow",
+      "id": 2027,
+      "lua_id": 1021,
+      "raw_url": ""
+    },
+    {
+      "name": "angelwings_sherlok_1",
+      "id": 2028,
+      "lua_id": 1020,
+      "raw_url": ""
+    },
+    {
+      "name": "angelwings_sherlok",
+      "id": 2029,
+      "lua_id": 1020,
+      "raw_url": ""
+    },
+    {
+      "name": "luasense_sherlok",
+      "id": 2030,
+      "lua_id": 1018,
+      "raw_url": ""
+    },
+    {
+      "name": "angelwings_skivert",
+      "id": 2031,
+      "lua_id": 1020,
+      "raw_url": ""
+    },
+    {
+      "name": "angelwings_sora",
+      "id": 2032,
+      "lua_id": 1020,
+      "raw_url": ""
+    },
+    {
+      "name": "angelwings_spoofer",
+      "id": 2033,
+      "lua_id": 1020,
+      "raw_url": ""
+    },
+    {
+      "name": "angelwings_suchys",
+      "id": 2034,
+      "lua_id": 1020,
+      "raw_url": ""
+    },
+    {
+      "name": "angelwings_swarovskiy",
+      "id": 2035,
+      "lua_id": 1020,
+      "raw_url": ""
+    },
+    {
+      "name": "angelwings_valar",
+      "id": 2036,
+      "lua_id": 1020,
+      "raw_url": ""
+    },
+    {
+      "name": "xoyaw_sherlok",
+      "id": 2037,
+      "lua_id": 1023,
+      "raw_url": ""
+    },
+    {
+      "name": "angelwings_yuki",
+      "id": 2038,
+      "lua_id": 1020,
+      "raw_url": ""
+    }
+  ]
+}

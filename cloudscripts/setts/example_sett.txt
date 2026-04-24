@@ -1,0 +1,3 @@
+Example Neverlose sett file
+Setting1=value1
+Setting2=value2
